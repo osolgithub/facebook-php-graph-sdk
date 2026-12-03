@@ -1,42 +1,19 @@
 {
-    "name": "facebook/graph-sdk",
-    "description": "Facebook SDK for PHP",
-    "keywords": ["facebook", "sdk"],
+    "name": "osolsolutions/facebook-php-graph-sdk",
+    "description": "Fork of Facebook SDK for PHP. Meta is no lonmger actively maintining it. Hence PHP 8 shows so many **deprecated** bugs. which it fixed here",
     "type": "library",
-    "homepage": "https://github.com/facebook/php-graph-sdk",
-    "license": "Facebook Platform",
-    "authors": [
-        {
-            "name": "Facebook",
-            "homepage": "https://github.com/facebook/php-graph-sdk/contributors"
-        }
-    ],
-    "require": {
-        "php": "^5.4|^7.0"
-    },
-    "require-dev": {
-        "phpunit/phpunit": "~4.0",
-        "mockery/mockery": "~0.8",
-        "guzzlehttp/guzzle": "~5.0"
-    },
-    "suggest": {
-        "paragonie/random_compat": "Provides a better CSPRNG option in PHP 5",
-        "guzzlehttp/guzzle": "Allows for implementation of the Guzzle HTTP client"
-    },
+    "license": "MIT",
     "autoload": {
         "psr-4": {
             "Facebook\\": "src/Facebook/"
         },
         "files": ["src/Facebook/polyfills.php"]
     },
-    "autoload-dev": {
-        "psr-4": {
-            "Facebook\\Tests\\": "tests/"
+    "authors": [
+        {
+            "name": "Sreekanth Dayanand",
+            "email": "osolgithub@gmail.com"
         }
-    },
-    "extra": {
-        "branch-alias": {
-            "dev-master": "5.x-dev"
-        }
-    }
+    ],
+    "require": {}
 }
