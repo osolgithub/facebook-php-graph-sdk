@@ -1,6 +1,7 @@
 {
     "name": "osolsolutions/facebook-php-graph-sdk",
     "description": "Fork of Facebook SDK for PHP. Meta is no lonmger actively maintining it. Hence PHP 8 shows so many **deprecated** bugs. which it fixed here",
+    "keywords": ["facebook", "sdk", "PHP 8"],
     "type": "library",
     "license": "MIT",
     "autoload": {
