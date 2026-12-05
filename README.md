@@ -1,4 +1,4 @@
-# Facebook SDK for PHP (v5)
+# Facebook SDK for PHP (v8)
 
 [![Build Status](https://img.shields.io/travis/facebook/php-graph-sdk/5.x.svg)](https://travis-ci.org/facebook/php-graph-sdk)
 [![Scrutinizer Code Quality](https://scrutinizer-ci.com/g/facebook/php-graph-sdk/badges/quality-score.png?b=5.x)](https://scrutinizer-ci.com/g/facebook/php-graph-sdk/?branch=5.x)
@@ -24,7 +24,7 @@ Upgrading from v4.x? Facebook PHP SDK v5.x introduced breaking changes. Please [
 
 ## Usage
 
-> **Note:** This version of the Facebook SDK for PHP requires PHP 5.4 or greater.
+> **Note:** This version of the Facebook SDK for PHP requires PHP 8.0 or greater.
 
 Simple GET example of a user's profile.
 
