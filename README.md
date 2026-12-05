@@ -4,11 +4,13 @@
 [![Scrutinizer Code Quality](https://scrutinizer-ci.com/g/facebook/php-graph-sdk/badges/quality-score.png?b=5.x)](https://scrutinizer-ci.com/g/facebook/php-graph-sdk/?branch=5.x)
 [![Latest Stable Version](http://img.shields.io/badge/Latest%20Stable-5.7.0-blue.svg)](https://packagist.org/packages/facebook/graph-sdk)
 
-This repository contains the open source PHP SDK that allows you to access the Facebook Platform from your PHP app.
+This repository contains  **FORK** of the open source official FacefookPHP SDK that allows you to access the Facebook Platform from your PHP app.
+
+Meta is not maintaining it for past few years. Hence may bugs with the latest PHP version updates remained unresolved. This package has resolved all such bugs as on 5th Decemeber 2026
 
 ## Installation
 
-The Facebook PHP SDK can be installed with [Composer](https://getcomposer.org/). Run this command:
+This Facebook PHP SDK can be installed with [Composer](https://getcomposer.org/). Run this command:
 osolsolutions/facebook-php-graph-sdk
 ```sh
 composer require osolsolutions/facebook-php-graph-sdk
@@ -84,8 +86,16 @@ For us to accept contributions you will have to first have signed the [Contribut
 
 ## License
 
-Please see the [license file](https://github.com/facebook/php-graph-sdk/blob/master/LICENSE) for more information.
+This package is licensed under [MIT licence](https://opensource.org/license/mit)
+
+Original package License [license file](https://github.com/facebook/php-graph-sdk/blob/master/LICENSE) for more information.
 
 ## Security Vulnerabilities
 
-If you have found a security issue, please contact the maintainers directly at [me@sammyk.me](mailto:me@sammyk.me).
+If you have found a security issue, please contact the maintainers directly at osolgithub@gmail.com
+
+
+## URLs and paths
+
+1. [Git](https://github.com/osolgithub/facebook-php-graph-sdk)
+2. Development Path : C:\projects\MyContributions\facebook-php-graph-api\facebook-php-graph-sdk
